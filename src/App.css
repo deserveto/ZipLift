@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+ 
+@layer base {
+  :root {
+    /* Pink Theme - Light */
+    --background: 330 30% 98%;
+    --foreground: 330 10% 10%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 330 10% 10%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 330 10% 10%;
+    
+    --primary: 330 85% 60%; /* Hot Pink */
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 330 30% 94%;
+    --secondary-foreground: 330 40% 20%;
+    
+    --muted: 330 20% 94%;
+    --muted-foreground: 330 10% 40%;
+    
+    --accent: 330 30% 94%;
+    --accent-foreground: 330 40% 20%;
+    
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 330 20% 90%;
+    --input: 330 20% 90%;
+    --ring: 330 85% 60%;
+    
+    --radius: 0.5rem;
+
+    /* Design System Tokens (Mapped) */
+    --ds-bg: 330 30% 98%;
+    --ds-surface-primary: 0 0% 100%;
+    --ds-surface-secondary: 330 30% 96%;
+    --ds-surface-overlay: 0 0% 100% / 0.8;
+
+    --ds-text-primary: 330 10% 10%;
+    --ds-text-secondary: 330 8% 45%;
+    --ds-text-tertiary: 330 5% 65%;
+    --ds-text-inverted: 0 0% 100%;
+
+    --ds-accent-primary: 330 85% 60%; /* Hot Pink */
+    --ds-accent-blue: 210 100% 60%;
+    --ds-accent-red: 0 84% 60%;
+    --ds-accent-green: 142 70% 50%;
+    --ds-accent-warning: 38 92% 50%;
+
+    --ds-border-subtle: 330 20% 90%;
+    --ds-border-focus: 330 40% 80%;
+  }
+ 
+  .dark {
+    /* Pink Theme - Dark */
+    --background: 330 25% 10%; /* Dark Plum */
+    --foreground: 330 10% 95%;
+    
+    --card: 330 25% 12%;
+    --card-foreground: 330 10% 95%;
+    
+    --popover: 330 25% 12%;
+    --popover-foreground: 330 10% 95%;
+    
+    --primary: 330 85% 60%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 330 25% 18%;
+    --secondary-foreground: 330 10% 95%;
+    
+    --muted: 330 25% 18%;
+    --muted-foreground: 330 10% 65%;
+    
+    --accent: 330 25% 18%;
+    --accent-foreground: 330 10% 95%;
+    
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 330 20% 20%;
+    --input: 330 20% 20%;
+    --ring: 330 85% 60%;
+
+    /* Design System Tokens (Dark) */
+    --ds-bg: 330 25% 10%;
+    --ds-surface-primary: 330 25% 14%;
+    --ds-surface-secondary: 330 25% 18%;
+    --ds-surface-overlay: 330 25% 14% / 0.8;
+
+    --ds-text-primary: 330 10% 95%;
+    --ds-text-secondary: 330 10% 70%;
+    --ds-text-tertiary: 330 10% 50%;
+    --ds-text-inverted: 0 0% 100%;
+
+    --ds-accent-primary: 330 85% 60%;
+    --ds-accent-blue: 210 100% 65%;
+    --ds-accent-red: 0 84% 65%;
+
+    --ds-border-subtle: 330 20% 22%;
+    --ds-border-focus: 330 40% 40%;
+  }
+}
+ 
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-ds-bg text-ds-text-primary antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  #root {
+    @apply h-screen w-screen overflow-hidden flex;
+  }
+}

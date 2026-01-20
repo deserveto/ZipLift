@@ -1,0 +1,160 @@
+{
+  "design_system_profile": {
+    "meta": {
+      "name": "ZipLift",
+      "style_archetype": "Soft UI / Modern Clean",
+      "description": "A high-fidelity dashboard interface characterized by heavy use of whitespace, soft diffuse shadows, pill-shaped elements, and a muted, professional color palette with high-contrast accents."
+    },
+    "global_tokens": {
+      "colors": {
+        "background": {
+          "app_bg": "#Eef0f5",
+          "surface_primary": "#FFFFFF",
+          "surface_secondary": "#F8F9FB",
+          "surface_overlay": "rgba(255, 255, 255, 0.8)"
+        },
+        "text": {
+          "primary": "#1A1A1A",
+          "secondary": "#6E7585",
+          "tertiary": "#A0A4B0",
+          "inverted": "#FFFFFF"
+        },
+        "accent": {
+          "primary": "#000000",
+          "secondary_blue": "#5B8DEF",
+          "secondary_red": "#E05D5D",
+          "indicator_active": "#2DCA73",
+          "indicator_warning": "#FFB946"
+        },
+        "border": {
+          "subtle": "#E5E8EF",
+          "focus": "#D1D5DB"
+        }
+      },
+      "typography": {
+        "font_family": "San-Serif (e.g., Inter, Roboto, or Plus Jakarta Sans)",
+        "weights": {
+          "regular": 400,
+          "medium": 500,
+          "semibold": 600,
+          "bold": 700
+        },
+        "hierarchy": {
+          "h1": { "size": "24px", "weight": "700", "letter_spacing": "-0.02em" },
+          "h2": { "size": "18px", "weight": "600", "letter_spacing": "-0.01em" },
+          "h3": { "size": "16px", "weight": "600" },
+          "body_main": { "size": "14px", "weight": "400" },
+          "body_small": { "size": "12px", "weight": "400", "color": "text.secondary" },
+          "label": { "size": "11px", "weight": "600", "text_transform": "uppercase", "letter_spacing": "0.05em" }
+        }
+      },
+      "spacing": {
+        "grid_base": 8,
+        "padding_card": "24px",
+        "padding_screen": "32px",
+        "gap_component": "16px"
+      },
+      "radii": {
+        "small": "8px",
+        "medium": "12px",
+        "large": "24px",
+        "pill": "999px",
+        "circle": "50%"
+      },
+      "shadows": {
+        "elevation_low": "0px 2px 4px rgba(0,0,0,0.02)",
+        "elevation_medium": "0px 8px 16px rgba(0,0,0,0.04), 0px 0px 2px rgba(0,0,0,0.02)",
+        "elevation_high": "0px 16px 32px rgba(0,0,0,0.06)",
+        "glow_soft": "0px 4px 12px rgba(91, 141, 239, 0.2)"
+      }
+    },
+    "component_specs": {
+      "layout_structure": {
+        "sidebar": {
+          "width": "80px",
+          "position": "left",
+          "style": "floating_vertical_pill_or_rail",
+          "background": "transparent"
+        },
+        "topbar": {
+          "height": "64px",
+          "style": "minimal_flex",
+          "elements": ["search_bar", "navigation_links", "user_profile"]
+        },
+        "main_content": {
+          "style": "masonry_or_grid",
+          "container_radius": "large"
+        }
+      },
+      "cards": {
+        "style": "clean_surface",
+        "background": "colors.background.surface_primary",
+        "border_radius": "radii.large",
+        "shadow": "shadows.elevation_medium",
+        "border": "none"
+      },
+      "buttons": {
+        "primary": {
+          "background": "colors.accent.primary",
+          "text_color": "colors.text.inverted",
+          "radius": "radii.pill",
+          "padding": "10px 24px",
+          "font_weight": "medium"
+        },
+        "icon_only": {
+          "background": "colors.background.surface_secondary",
+          "icon_color": "colors.text.secondary",
+          "radius": "radii.circle",
+          "size": "40px"
+        },
+        "secondary": {
+          "background": "transparent",
+          "border": "1px solid colors.border.subtle",
+          "text_color": "colors.text.secondary",
+          "radius": "radii.pill"
+        }
+      },
+      "navigation": {
+        "sidebar_items": {
+          "style": "vertical_stack",
+          "active_state": {
+            "icon_color": "colors.accent.primary",
+            "background": "colors.background.surface_secondary"
+          },
+          "inactive_state": {
+            "icon_color": "colors.text.tertiary"
+          }
+        },
+        "tabs": {
+          "style": "pill_toggle",
+          "active_bg": "colors.accent.primary",
+          "active_text": "colors.text.inverted"
+        }
+      },
+      "data_visualization": {
+        "process_flow": {
+          "connector_style": "dashed_line",
+          "connector_color": "colors.border.focus",
+          "node_style": "card_mini",
+          "node_radius": "radii.medium"
+        },
+        "status_badges": {
+          "style": "soft_tint",
+          "radius": "radii.small",
+          "padding": "4px 8px"
+        },
+        "avatars": {
+          "shape": "radii.circle",
+          "grouping": "overlap_cluster",
+          "border": "2px solid colors.background.surface_primary"
+        }
+      }
+    },
+    "visual_rules": {
+      "contrast_principle": "High contrast for text/actions, low contrast for structure/containers.",
+      "whitespace_density": "High (Comfortable)",
+      "skeuomorphism": "Minimal (uses shadow for depth, not texture)",
+      "iconography": "Line/Stroke style for navigation, Solid/Filled for active actions."
+    }
+  }
+}
